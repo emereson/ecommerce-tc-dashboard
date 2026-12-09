@@ -35,7 +35,7 @@ const menuItems = [
   //   },
   //   { name: "Foros", href: "/dashboard/foros", icon: <LuMessagesSquare /> },
   //   { name: "Descuentos", href: "/dashboard/descuentos", icon: <LuTag /> },
-  //   { name: "Banners", href: "/dashboard/banner", icon: <LuImage /> },
+  { name: "Banners", href: "/dashboard/banner", icon: <LuImage /> },
   //   {
   //     name: "Suscripciones",
   //     href: "/dashboard/suscripciones",
